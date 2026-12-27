@@ -6,7 +6,7 @@ A Java-based desktop application for managing core university operations, includ
 
 ## Overview
 
-The University Management System is built with Java Swing for the desktop interface and MySQL for database storage. JDBC is used to connect the application to the database.
+The university Management System is built with Java Swing for the desktop interface and MySQL for database storage. JDBC is used to connect the application to the database.
 
 ## Features
 
