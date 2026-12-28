@@ -2,7 +2,7 @@
 
 A Java-based desktop application for managing core university operations, including student and faculty records, leave management, examination results, and fee information.
 
-**Academic context:** QUEST — Quaid-e-Awam University of Engineering, Science & Technology, Nawabshah.
+**Academic context:** QUEST ( Quaid-e-Awam University of Engineering, Science & Technology), Nawabshah.
 
 ## Overview
 
